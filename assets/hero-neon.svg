@@ -1,0 +1,35 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="120" y1="120" x2="1080" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3B3B"/>
+      <stop offset="0.52" stop-color="#FF6B35"/>
+      <stop offset="1" stop-color="#35D0FF"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(610 420) rotate(90) scale(300 420)">
+      <stop stop-color="#FF3B3B" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#05070D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" rx="40" fill="#080B12"/>
+  <rect x="40" y="40" width="1120" height="720" rx="32" fill="url(#g2)" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="290" cy="210" r="110" fill="rgba(255,59,59,0.14)"/>
+  <circle cx="920" cy="170" r="140" fill="rgba(53,208,255,0.12)"/>
+  <circle cx="970" cy="590" r="170" fill="rgba(255,107,53,0.12)"/>
+
+  <g opacity="0.95">
+    <path d="M330 470C330 410 380 360 440 360H760C820 360 870 410 870 470C870 530 820 580 760 580H440C380 580 330 530 330 470Z" fill="url(#g1)" fill-opacity="0.16" stroke="url(#g1)" stroke-width="4"/>
+    <path d="M455 425H480V455H515V425H540V505H515V475H480V505H455V425Z" fill="#F7F7FB"/>
+    <path d="M595 425H620V455H655V425H680V505H655V475H620V505H595V425Z" fill="#F7F7FB"/>
+    <path d="M705 440C705 428 715 418 727 418H782C794 418 804 428 804 440V490C804 502 794 512 782 512H727C715 512 705 502 705 490V440Z" fill="#F7F7FB"/>
+    <path d="M728 440H756V468H728V440Z" fill="#FF3B3B"/>
+    <path d="M760 440H782V468H760V440Z" fill="#35D0FF"/>
+    <path d="M728 472H782V490H728V472Z" fill="#FF6B35"/>
+  </g>
+
+  <g stroke="rgba(255,255,255,0.12)" stroke-width="2" opacity="0.8">
+    <path d="M120 140H240"/>
+    <path d="M960 120H1080"/>
+    <path d="M140 640H280"/>
+    <path d="M900 650H1060"/>
+  </g>
+</svg>

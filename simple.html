@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Más Violencia | Versión simple</title>
+  <meta
+    name="description"
+    content="Versión simple y profesional del proyecto sobre violencia, con video, ideas clave y acciones rápidas."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar" aria-label="Principal">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <div>
+          <p class="eyebrow">Versión simple</p>
+          <h1>No Más Violencia</h1>
+        </div>
+      </div>
+      <div class="topbar-links">
+        <a href="#resumen">Resumen</a>
+        <a href="#video">Video</a>
+        <a href="#acciones">Acciones</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="simple-shell">
+    <section class="simple-panel simple-hero reveal" id="resumen">
+      <div>
+        <p class="eyebrow">No más violencia</p>
+        <h2 class="simple-title">Violencia Cero</h2>
+        <p class="simple-text">
+          Una versión limpia y profesional del mismo tema: cómo detectar violencia, qué hacer
+          y a quién acudir.
+        </p>
+        <div class="simple-actions">
+          <a class="button primary" href="#acciones">Ver acciones</a>
+          <button class="button ghost" id="tipButton" type="button">Consejo rápido</button>
+        </div>
+      </div>
+      <div class="simple-media">
+        <img src="assets/hero-neon.svg" alt="Ilustración de prevención de violencia en estilo moderno">
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <div class="section-head">
+        <p class="eyebrow">Puntos clave</p>
+        <h3>Lo esencial del proyecto</h3>
+      </div>
+
+      <div class="simple-grid">
+        <article class="simple-card">
+          <h4>Escuchar</h4>
+          <ul>
+            <li>Evita burlas y juicios rápidos.</li>
+            <li>Da espacio a la otra persona.</li>
+          </ul>
+        </article>
+        <article class="simple-card">
+          <h4>Registrar</h4>
+          <ul>
+            <li>Guarda mensajes o pruebas si es digital.</li>
+            <li>Anota qué pasó y cuándo.</li>
+          </ul>
+        </article>
+        <article class="simple-card">
+          <h4>Apoyar</h4>
+          <ul>
+            <li>Busca ayuda confiable.</li>
+            <li>No dejes sola a la persona afectada.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="video">
+      <div class="section-head">
+        <p class="eyebrow">Video</p>
+        <h3>Apoyo audiovisual</h3>
+      </div>
+
+      <div class="video-box">
+        <video controls preload="metadata" poster="assets/video-poster.svg">
+          <source src="assets/estrategias-erradicar-violencia.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="acciones">
+      <div class="section-head">
+        <p class="eyebrow">Acciones rápidas</p>
+        <h3>Checklist profesional</h3>
+      </div>
+
+      <div class="action-layout">
+        <form class="checklist" id="checklist">
+          <label><input type="checkbox" checked> Escucho antes de responder.</label>
+          <label><input type="checkbox"> Pido apoyo si algo me preocupa.</label>
+          <label><input type="checkbox"> Cuido mi información en redes.</label>
+          <label><input type="checkbox"> No normalizo insultos o amenazas.</label>
+        </form>
+
+        <div class="action-panel">
+          <div class="progress-wrap" aria-live="polite">
+            <div class="progress-info">
+              <span>Avance</span>
+              <strong id="progressLabel">0%</strong>
+            </div>
+            <div class="progress-bar" aria-hidden="true">
+              <span id="progressFill"></span>
+            </div>
+          </div>
+          <div class="action-tip">
+            <p class="eyebrow">Idea clave</p>
+            <h4>Respeta, documenta y acompaña.</h4>
+            <p id="tipText">La prevención empieza cuando no normalizamos el maltrato.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="identity-strip footer-strip">
+      <div>
+        <p class="strip-label">Nombre</p>
+        <strong>COSME RUTIAGA LAHHEL SHAIEL</strong>
+      </div>
+      <div>
+        <p class="strip-label">Grupo</p>
+        <strong>3°1 MATUTINO</strong>
+      </div>
+      <div>
+        <p class="strip-label">Escuela</p>
+        <strong>ESCUELA PREPARATORIA OFICIAL NUM 90</strong>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Versión simple del tema de violencia.</p>
+    <a class="footer-link" href="index.html">Volver a la versión completa</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Más Violencia</title>
+  <meta
+    name="description"
+    content="Página específica sobre violencia con temas, escalas, cuestionario, objetos visuales y video educativo."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="hero">
+    <nav class="topbar" aria-label="Principal">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <div>
+          <p class="eyebrow">Prevención y respuesta</p>
+          <h1>No Más Violencia</h1>
+        </div>
+      </div>
+
+      <div class="topbar-links">
+        <a href="#temas">Temas</a>
+        <a href="#escalas">Escalas</a>
+        <a href="#objetos">Objetos</a>
+        <a href="#cuestionario">Cuestionario</a>
+        <a href="#video">Video</a>
+      </div>
+    </nav>
+
+    <section class="hero-grid reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Tema específico</p>
+        <h2>Violencia Cero</h2>
+        <p class="lead">
+          Una página formal y directa para explicar la violencia, reconocer sus formas y responder
+          con apoyo, respeto y prevención. El enfoque es claro, específico y profesional.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#cuestionario">Empezar</a>
+          <button class="button ghost" id="tipButton" type="button">Consejo rápido</button>
+        </div>
+
+        <div class="stats">
+          <article class="stat-card">
+            <strong>6</strong>
+            <span>temas específicos</span>
+          </article>
+          <article class="stat-card">
+            <strong>3</strong>
+            <span>escalas de lectura</span>
+          </article>
+          <article class="stat-card">
+            <strong>1</strong>
+            <span>video educativo</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="assets/hero-neon.svg" alt="Ilustración de prevención de violencia en estilo moderno">
+        <div class="hero-badges">
+          <div class="badge-card">
+            <span>01</span>
+            <strong>Detectar</strong>
+            <p>Reconocer señales antes de que crezcan.</p>
+          </div>
+          <div class="badge-card">
+            <span>02</span>
+            <strong>Proteger</strong>
+            <p>Usar apoyo, límites y denuncia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main id="contenido">
+    <section class="panel reveal" id="temas">
+      <div class="section-head">
+        <p class="eyebrow">Temas específicos</p>
+        <h3>Qué tipos de violencia se estudian aquí</h3>
+        <p>
+          El contenido se centra en situaciones reales que pueden aparecer en la escuela, la casa
+          o internet. Cada tema incluye señales y una forma de actuar.
+        </p>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card topic-school">
+          <p class="topic-index">01</p>
+          <h4>Violencia escolar</h4>
+          <ul>
+            <li>Burlas, exclusión y acoso.</li>
+            <li>Conflictos entre compañeros.</li>
+            <li>Apoyo de docentes y orientadores.</li>
+          </ul>
+        </article>
+        <article class="topic-card topic-digital">
+          <p class="topic-index">02</p>
+          <h4>Violencia digital</h4>
+          <ul>
+            <li>Ciberacoso y mensajes ofensivos.</li>
+            <li>Difusión de rumores o imágenes.</li>
+            <li>Guardar evidencia y bloquear.</li>
+          </ul>
+        </article>
+        <article class="topic-card topic-verbal">
+          <p class="topic-index">03</p>
+          <h4>Violencia verbal</h4>
+          <ul>
+            <li>Insultos, humillaciones y burlas.</li>
+            <li>Lenguaje que daña y degrada.</li>
+            <li>Poner límites con respeto.</li>
+          </ul>
+        </article>
+        <article class="topic-card topic-family">
+          <p class="topic-index">04</p>
+          <h4>Violencia familiar</h4>
+          <ul>
+            <li>Gritos, amenazas o control.</li>
+            <li>Ambientes tensos o inseguros.</li>
+            <li>Buscar ayuda confiable.</li>
+          </ul>
+        </article>
+        <article class="topic-card topic-mental">
+          <p class="topic-index">05</p>
+          <h4>Violencia psicológica</h4>
+          <ul>
+            <li>Manipulación y chantaje emocional.</li>
+            <li>Intimidación o miedo constante.</li>
+            <li>Escuchar y acompañar sin minimizar.</li>
+          </ul>
+        </article>
+        <article class="topic-card topic-community">
+          <p class="topic-index">06</p>
+          <h4>Violencia comunitaria</h4>
+          <ul>
+            <li>Ambientes inseguros o agresivos.</li>
+            <li>Normalización del conflicto.</li>
+            <li>Organización y prevención.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="escalas">
+      <div class="section-head">
+        <p class="eyebrow">Escalas</p>
+        <h3>Mediciones rápidas para entender la situación</h3>
+        <p>
+          Estas escalas no diagnostican, pero sí ayudan a ubicar la frecuencia, el impacto y la respuesta.
+        </p>
+      </div>
+
+      <div class="scale-grid">
+        <article class="scale-card">
+          <div class="scale-head">
+            <div>
+              <p class="card-tag">Frecuencia</p>
+              <h4>¿Cada cuánto pasa?</h4>
+            </div>
+            <strong class="scale-value" data-scale-value="frequency">1 / 5</strong>
+          </div>
+          <input id="frequencyScale" class="scale-input" type="range" min="1" max="5" value="1" aria-label="Escala de frecuencia">
+          <p class="scale-label" data-scale-label="frequency">Nunca o casi nunca.</p>
+          <div class="mini-meter"><span data-scale-meter="frequency"></span></div>
+        </article>
+
+        <article class="scale-card">
+          <div class="scale-head">
+            <div>
+              <p class="card-tag">Impacto</p>
+              <h4>¿Qué tanto afecta?</h4>
+            </div>
+            <strong class="scale-value" data-scale-value="impact">1 / 5</strong>
+          </div>
+          <input id="impactScale" class="scale-input" type="range" min="1" max="5" value="1" aria-label="Escala de impacto">
+          <p class="scale-label" data-scale-label="impact">Afectación leve o aislada.</p>
+          <div class="mini-meter"><span data-scale-meter="impact"></span></div>
+        </article>
+
+        <article class="scale-card">
+          <div class="scale-head">
+            <div>
+              <p class="card-tag">Respuesta</p>
+              <h4>¿Qué tan preparado estás?</h4>
+            </div>
+            <strong class="scale-value" data-scale-value="response">1 / 5</strong>
+          </div>
+          <input id="responseScale" class="scale-input" type="range" min="1" max="5" value="1" aria-label="Escala de respuesta">
+          <p class="scale-label" data-scale-label="response">Necesitas apoyo para actuar.</p>
+          <div class="mini-meter"><span data-scale-meter="response"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="objetos">
+      <div class="section-head">
+        <p class="eyebrow">Objetos relacionados</p>
+        <h3>Elementos visuales que encajan con el tema</h3>
+        <p>Se usaron imágenes locales con estilo visual moderno para reforzar el concepto sin perder claridad.</p>
+      </div>
+
+      <div class="object-grid">
+        <figure class="object-card">
+          <img src="assets/control.svg" alt="Control de videojuego con estilo neón">
+          <figcaption>Control: manejar la respuesta sin explotar.</figcaption>
+        </figure>
+        <figure class="object-card">
+          <img src="assets/escudo.svg" alt="Escudo protector en estilo moderno">
+          <figcaption>Escudo: poner límites y pedir ayuda.</figcaption>
+        </figure>
+        <figure class="object-card">
+          <img src="assets/chat.svg" alt="Burbuja de chat con advertencia">
+          <figcaption>Chat: cuidar lo que se escribe en redes.</figcaption>
+        </figure>
+        <figure class="object-card">
+          <img src="assets/red-apoyo.svg" alt="Red de apoyo en estilo moderno">
+          <figcaption>Red de apoyo: no enfrentar todo solo.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="cuestionario">
+      <div class="section-head">
+        <p class="eyebrow">Cuestionario</p>
+        <h3>Autoevaluación corta</h3>
+        <p>Marca la opción que mejor describa tu reacción. El resultado orienta y no etiqueta.</p>
+      </div>
+
+      <form id="questionnaire" class="questionnaire">
+        <fieldset class="question-card">
+          <legend>1. Si ves burlas o insultos, ¿qué haces?</legend>
+          <label><input type="radio" name="q1" value="0" required> No digo nada.</label>
+          <label><input type="radio" name="q1" value="1"> Trato de ignorarlo.</label>
+          <label><input type="radio" name="q1" value="2"> Busco a alguien de confianza.</label>
+          <label><input type="radio" name="q1" value="3"> Actúo y pido apoyo.</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+          <legend>2. Si alguien cambia mucho de ánimo o se aísla, ¿cómo reaccionas?</legend>
+          <label><input type="radio" name="q2" value="0" required> No me doy cuenta.</label>
+          <label><input type="radio" name="q2" value="1"> Me preocupa, pero no pregunto.</label>
+          <label><input type="radio" name="q2" value="2"> Me acerco y escucho.</label>
+          <label><input type="radio" name="q2" value="3"> Acompaño y aviso si hace falta.</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+          <legend>3. En redes, ¿qué tan cuidadoso eres?</legend>
+          <label><input type="radio" name="q3" value="0" required> Comparto sin revisar.</label>
+          <label><input type="radio" name="q3" value="1"> Cuido solo algunas cosas.</label>
+          <label><input type="radio" name="q3" value="2"> Pienso antes de publicar.</label>
+          <label><input type="radio" name="q3" value="3"> Protejo datos y detengo el acoso.</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+          <legend>4. ¿Qué tan fácil te resulta pedir ayuda?</legend>
+          <label><input type="radio" name="q4" value="0" required> Me cuesta mucho.</label>
+          <label><input type="radio" name="q4" value="1"> Solo si ya es grave.</label>
+          <label><input type="radio" name="q4" value="2"> Cuando algo me preocupa.</label>
+          <label><input type="radio" name="q4" value="3"> Rápido y con claridad.</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+          <legend>5. Si una discusión sube de tono, ¿qué haces?</legend>
+          <label><input type="radio" name="q5" value="0" required> Respondo peor.</label>
+          <label><input type="radio" name="q5" value="1"> Me bloqueo.</label>
+          <label><input type="radio" name="q5" value="2"> Intento calmar la situación.</label>
+          <label><input type="radio" name="q5" value="3"> Pongo límites y busco resolver.</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+          <legend>6. ¿Qué tan clara tienes tu red de apoyo?</legend>
+          <label><input type="radio" name="q6" value="0" required> No sé a quién acudir.</label>
+          <label><input type="radio" name="q6" value="1"> Solo conozco a una persona.</label>
+          <label><input type="radio" name="q6" value="2"> Tengo varias personas de confianza.</label>
+          <label><input type="radio" name="q6" value="3"> Tengo una red clara y fuerte.</label>
+        </fieldset>
+
+        <div class="questionnaire-footer">
+          <button class="button primary" type="submit">Calcular resultado</button>
+          <p class="questionnaire-note">El resultado sirve para orientar decisiones.</p>
+        </div>
+      </form>
+
+      <aside class="result-card" aria-live="polite">
+        <p class="eyebrow">Resultado</p>
+        <h4 id="resultTitle">Aún no hay respuestas.</h4>
+        <p id="resultText">Completa el cuestionario para ver una lectura general y recomendaciones.</p>
+        <div class="result-meter">
+          <span id="resultFill"></span>
+        </div>
+        <p class="result-score"><strong id="resultScore">0 / 18</strong></p>
+      </aside>
+    </section>
+
+    <section class="panel reveal" id="video">
+      <div class="section-head">
+        <p class="eyebrow">Video</p>
+        <h3>Apoyo visual para el proyecto</h3>
+        <p>Se agregó un video local para reforzar el tema central de la violencia y su prevención.</p>
+      </div>
+
+      <div class="video-box">
+        <video controls preload="metadata" poster="assets/video-poster.svg">
+          <source src="assets/estrategias-erradicar-violencia.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="acciones">
+      <div class="section-head">
+        <p class="eyebrow">Acciones</p>
+        <h3>Plan corto de respuesta</h3>
+        <p>Si notas una situación de riesgo, estas acciones te ayudan a no normalizarla.</p>
+      </div>
+
+      <div class="action-layout">
+        <form class="checklist" id="checklist">
+          <label><input type="checkbox" checked> Escucho antes de juzgar.</label>
+          <label><input type="checkbox"> Guardo evidencia si hay acoso digital.</label>
+          <label><input type="checkbox"> Hablo con una persona de confianza.</label>
+          <label><input type="checkbox"> Cuido mis contraseñas y mi privacidad.</label>
+          <label><input type="checkbox"> Acompaño sin minimizar lo que pasó.</label>
+        </form>
+
+        <div class="action-panel">
+          <div class="progress-wrap" aria-live="polite">
+            <div class="progress-info">
+              <span>Avance del plan</span>
+              <strong id="progressLabel">0%</strong>
+            </div>
+            <div class="progress-bar" aria-hidden="true">
+              <span id="progressFill"></span>
+            </div>
+          </div>
+
+          <div class="action-tip">
+            <p class="eyebrow">Idea clave</p>
+            <h4>Respeta, documenta y acompaña.</h4>
+            <p id="tipText">La prevención empieza cuando no normalizamos el maltrato.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="identity-strip footer-strip">
+      <div>
+        <p class="strip-label">Nombre</p>
+        <strong>COSME RUTIAGA LAHHEL SHAIEL</strong>
+      </div>
+      <div>
+        <p class="strip-label">Grupo</p>
+        <strong>3°1 MATUTINO</strong>
+      </div>
+      <div>
+        <p class="strip-label">Escuela</p>
+        <strong>ESCUELA PREPARATORIA OFICIAL NUM 90</strong>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Prevención de la violencia con enfoque específico y profesional.</p>
+    <a class="footer-link" href="#contenido">Volver arriba</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

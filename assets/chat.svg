@@ -1,0 +1,18 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="200" y1="140" x2="690" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6B35"/>
+      <stop offset="1" stop-color="#35D0FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" rx="36" fill="#090B12"/>
+  <rect x="190" y="190" width="520" height="280" rx="36" fill="url(#g1)" fill-opacity="0.16" stroke="url(#g1)" stroke-width="5"/>
+  <path d="M340 470L300 540L410 485" fill="url(#g1)" fill-opacity="0.16" stroke="url(#g1)" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="250" y="250" width="260" height="28" rx="14" fill="#F7F7FB"/>
+  <rect x="250" y="300" width="380" height="24" rx="12" fill="#F7F7FB" fill-opacity="0.8"/>
+  <rect x="250" y="345" width="310" height="24" rx="12" fill="#F7F7FB" fill-opacity="0.8"/>
+  <circle cx="610" cy="290" r="50" fill="#FF3B3B"/>
+  <path d="M592 272H628V308H592V272Z" fill="#090B12"/>
+  <path d="M600 280L620 300" stroke="#F7F7FB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M620 280L600 300" stroke="#F7F7FB" stroke-width="6" stroke-linecap="round"/>
+</svg>

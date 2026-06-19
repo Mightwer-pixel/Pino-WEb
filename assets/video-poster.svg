@@ -1,0 +1,16 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="180" y1="120" x2="1100" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3B3B"/>
+      <stop offset="0.52" stop-color="#FF6B35"/>
+      <stop offset="1" stop-color="#35D0FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" rx="36" fill="#080B12"/>
+  <circle cx="270" cy="180" r="150" fill="rgba(255,59,59,0.14)"/>
+  <circle cx="1040" cy="170" r="180" fill="rgba(53,208,255,0.12)"/>
+  <circle cx="960" cy="560" r="220" fill="rgba(255,107,53,0.12)"/>
+  <rect x="120" y="110" width="1040" height="500" rx="32" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+  <path d="M510 245L785 360L510 475V245Z" fill="url(#g1)" fill-opacity="0.18" stroke="url(#g1)" stroke-width="6" stroke-linejoin="round"/>
+  <text x="640" y="585" text-anchor="middle" fill="#F7F7FB" font-family="Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="4">VIDEO EDUCATIVO</text>
+</svg>
